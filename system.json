@@ -1,0 +1,20 @@
+{
+  "id": "ttrpg-dev",
+  "title": "TTRPG Dev",
+  "description": "Прототип собственной настольной ролевой системы.",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "esmodules": ["dist/system.mjs"],
+  "styles": ["dist/system.css"],
+  "documentTypes": {
+    "Actor": {
+      "character": {}
+    },
+    "Item": {
+      "experience": {}
+    }
+  }
+}
